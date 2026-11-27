@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes flashEmerald {
+  0% { background-color: #d1fae5; }
+  100% { background-color: transparent; }
+}
+
+.animate-row-flash {
+  animation: flashEmerald 2.2s ease-out;
+}
